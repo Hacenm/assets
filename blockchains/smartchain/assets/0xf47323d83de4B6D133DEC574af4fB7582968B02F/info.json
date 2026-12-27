@@ -1,0 +1,21 @@
+{
+    "name": "rimtoken",
+    "website": "https://rimtoken.carrd.co",
+    "description": "RIM Token is a BEP20 community and utility token built on BNB Smart Chain.",
+    "explorer": "https://bscscan.com/token/0xf47323d83de4B6D133DEC574af4fB7582968B02F#transactions",
+    "type": "BEP20",
+    "symbol": "RIM",
+    "decimals": 18,
+    "status": "active",
+    "id": "0xf47323d83de4B6D133DEC574af4fB7582968B02F",
+    "links": [
+        {
+            "name": "telegram",
+            "url": "https://t.me/rimtoken9"
+        },
+        {
+            "name": "youtube",
+            "url": "https://www.youtube.com/@Rimtoken"
+        }
+    ]
+}
